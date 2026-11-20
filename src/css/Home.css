@@ -1,0 +1,73 @@
+
+#home-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #FAF7EF;
+}
+
+/* Hero image */
+
+#image-div {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+#mainImage {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#partOfMission {
+    position: absolute;
+    top: 85%;
+    left: 7%;
+    padding: 14px 28px;
+    border-radius: 30px;
+    border: none;
+    background-color: #F4B942;
+    color: #0B2D52;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#partOfMission:hover {
+    background-color: #FFFFFF;
+    transform: scale(1.06);
+}
+
+/* Category cards */
+
+#sections-box {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 25px 3%;
+    background-color: #FAF7EF;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    #sections-box {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    #main {
+        width: 90%;
+    }
+
+    #partOfMission {
+        top: 70%;
+        left: 5%;
+        padding: 9px 15px;
+        font-size: 12px;
+    }
+}
