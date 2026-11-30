@@ -40,6 +40,7 @@ function HomePage() {
                     subtitleColor="#FFFFFF"
                     headingColor="#FFFFFF"
                     btn="#F4B942"
+                    path={"/dogDonation"}
                     btnTextColor="#0B2D52"
                     descp="Help & Support"
                 />

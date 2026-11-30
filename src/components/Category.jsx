@@ -1,7 +1,8 @@
-
+import { useNavigate } from "react-router-dom";
 import "./Category.css";
 
 function Category(props) {
+    const navigation=useNavigate();
     return (
         <div id="main" style={{ backgroundColor: props.bgc }}>
             <img id="image" src={props.image} alt={props.animal} />
@@ -26,6 +27,7 @@ function Category(props) {
 
             <button
                 id="btn"
+                onClick={()=>navigation(props.path)}
                 style={{
                     backgroundColor: props.btn,
                     color: props.btnTextColor

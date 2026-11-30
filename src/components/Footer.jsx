@@ -52,7 +52,7 @@ function Footer() {
                     <h3>Follow Us</h3>
 
                     <div id="social-icons">
-                        <a href="" target="_blank"><FaFacebook /></a>
+                        <a href="https://www.facebook.com/share/1DTfPc3KWo/?mibextid=wwXIfr" target="_blank"><FaFacebook /></a>
                         <a href="https://www.instagram.com/srikaryasiddhifoundation/" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
                         <a href="#"><FaYoutube /></a>
                     </div>
