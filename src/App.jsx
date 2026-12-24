@@ -7,6 +7,12 @@ import Food from "./pages/dogFood";
 import Bowl from "./pages/dogBowl";
 import Med from "./pages/dogMed";
 import Bed from "./pages/dogBed";
+import Cow from "./pages/cowDonation";
+import CBelt from "./pages/cowBelt";
+import CFood from "./pages/cowFood";
+import Feeder from "./pages/cowFeeder";
+import Service from "./pages/cowService";
+import CMed from "./pages/cowMed";
 function App() {
     return (
         <BrowserRouter>
@@ -18,7 +24,13 @@ function App() {
                 <Route path="/dogBowl" element={<Bowl/>} />
                 <Route path="/dogMed" element={<Med/>} />
                 <Route path="/dogBed" element={<Bed/>} />
-                
+                <Route path="/cowDonation" element={<Cow />} />
+                <Route path="/cowBelt" element={<CBelt/>} />
+                <Route path="/cowFood" element={<CFood/>} />
+                <Route path="/cowFeeder" element={<Feeder/>} />
+                <Route path="/cowService" element={<Service/>} />
+                <Route path="/cowMed" element={<CMed/>} />   
+                 
             </Routes>
         </BrowserRouter>
     );

@@ -70,6 +70,7 @@ function HomePage() {
                     btn="#F4B942"
                     btnTextColor="#0B2D52"
                     descp="Help & Support"
+                    path={"/cowDonation"}
                 />
 
             </div>
