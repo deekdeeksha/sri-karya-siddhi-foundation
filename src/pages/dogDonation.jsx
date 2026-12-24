@@ -5,6 +5,7 @@ import belt from "../assets/reflectiveBelt.png";
 import food from "../assets/dogfood.png"
 import bowl from "../assets/dogBowl.png"
 import medi from "../assets/dogMedicines.png";
+import bed from "../assets/dogBed.png";
 import Footer from "../components/Footer.jsx";
 
 import {
@@ -35,25 +36,29 @@ function dogDonation(){
             id:2,
             name:"Dog Food",
             des:"Fill their bowls, fill their hearts",
-            price:"₹ 50",
+            price:"₹ 80",
             quantity:"/pack",
-            image:food
+            image:food,
+            path:"/dogFood",
         },
         {
             id:3,
             name:"Food bowls",
             des:"Every dog deserves clean drinking water and food",
-            price:"₹ 80",
+            price:"₹ 100",
             quantity:"/piece",
-            image:bowl
+            image:bowl,
+            path:"/dogBowl",
         },
         {
             id:4,
-            name:"Medicines",
+            name:"Blankets and Beds",
             des:"Your care can help save a life.",
-            price:"₹ 150",
+            price:"₹ 100",
             quantity:"/pack",
-            image:medi
+            image:bed,
+            path:"/dogBed"
+            
         },
          {
             id:5,
@@ -61,7 +66,8 @@ function dogDonation(){
             des:"Your care can help save a life.",
             price:"₹ 150",
             quantity:"/pack",
-            image:medi
+            image:medi,
+            path:"/dogMed",
         },
         
     ]

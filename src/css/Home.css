@@ -9,7 +9,7 @@
 
 #image-div {
     width: 100%;
-    position: relative;
+    position: relative; /* parent */
     overflow: hidden;
 }
 
@@ -20,7 +20,7 @@
 }
 
 #partOfMission {
-    position: absolute;
+    position: absolute; /*child*/   
     top: 85%;
     left: 7%;
     padding: 14px 28px;
