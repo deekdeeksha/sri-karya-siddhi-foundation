@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import "../css/dogDonation.css";
 import belt from "../assets/reflectiveBelt.png";
 import food from "../assets/dogfood.png"
-import bowl from "../assets/dogBowl.png"
+import bowl from "../assets/dog/dogBowl.png"
 import medi from "../assets/dogMedicines.png";
 import bed from "../assets/dogBed.png";
 import Footer from "../components/Footer.jsx";

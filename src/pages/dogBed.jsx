@@ -3,10 +3,11 @@ import { useState } from "react";
 import { FaPaw, FaShieldAlt, FaMoon, FaHeart } from "react-icons/fa";
 import { GiDogBowl } from "react-icons/gi";
 
-import bed1 from "../assets/reflectiveBelt.png";
-import bed2 from "../assets/belt2.png";
-import bed3 from "../assets/belt3.png";
-import bed4 from "../assets/belt4.png";
+
+import belt1 from "../assets/reflectiveBelt.png";
+import belt2 from "../assets/dog/belt2.png";
+import belt3 from "../assets/dog/belt3.png";
+import belt4 from "../assets/dog/belt4.png";
 import Footer from "../components/Footer";
 
 import "../css/dogBed.css";

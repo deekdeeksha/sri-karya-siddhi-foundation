@@ -1,12 +1,12 @@
 
 import { useState } from "react";
-import { FaPaw, FaAmbulance, FaHeart, FaShieldAlt } from "react-icons/fa";
+import { FaAmbulance, FaHeart, FaShieldAlt } from "react-icons/fa";
 import { GiCow } from "react-icons/gi";
 
-import food1 from "../assets/cowFood.png";
-import food2 from "../assets/food2.png";
-import food3 from "../assets/food3.png";
-import food4 from "../assets/food4.png";
+import EMG1 from "../assets/cow/cowEmg.png";
+import EMG2 from "../assets/cow/cowEmg2.png";
+import EMG3 from "../assets/cow/cowEmg3.png";
+import EMG4 from "../assets/cow/cowEmg4.png";
 import Footer from "../components/Footer";
 
 import "../css/cowService.css";
@@ -15,10 +15,10 @@ function CowService() {
     const price = 450;
 
     const [quantity, setQuantity] = useState(1);
-    const [selectedImage, setSelectedImage] = useState(food1);
+    const [selectedImage, setSelectedImage] = useState(EMG1);
 
     // Add your other cow food images here when available
-    const foodImages = [food1, food2, food3, food4];
+    const foodImages = [EMG1, EMG2, EMG3, EMG4];
 
     const totalAmount = price * quantity;
 
@@ -185,7 +185,7 @@ function CowService() {
                 </p>
 
                 <div id="rescue-impact-card">
-                    <GiCow />
+                    <GiCow color="black"  size={50} />
                     <h3>One Rescue, One Life Saved</h3>
                     <p>
                         Help us rescue injured and abandoned

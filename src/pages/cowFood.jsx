@@ -1,12 +1,11 @@
-
 import { useState } from "react";
 import { FaPaw, FaLeaf, FaHeart, FaCarrot } from "react-icons/fa";
 import { GiCow } from "react-icons/gi";
 
-import food1 from "../assets/cowFood.png";
-import food2 from "../assets/food2.png";
-import food3 from "../assets/food3.png";
-import food4 from "../assets/food4.png";
+import food1 from "../assets/cow/cowFood.png";
+import food2 from "../assets/cow/cowFood2.png";
+import food3 from "../assets/cow/cowFood3.png";
+import food4 from "../assets/cow/cowFood4.png";
 import Footer from "../components/Footer";
 
 import "../css/cowFood.css";
@@ -184,7 +183,7 @@ function CowFood() {
                 </p>
 
                 <div id="food-impact-card">
-                    <GiCow />
+                  <GiCow color="black"  size={50} />
                     <h3>One Food Kit, One Happy Cow</h3>
                     <p>
                         Help us provide fresh fodder and nutritious

@@ -3,11 +3,11 @@ import { useState } from "react";
 import { FaPaw, FaShieldAlt, FaMoon, FaHeart } from "react-icons/fa";
 import { GiDogBowl } from "react-icons/gi";
 
-import Med1 from "../assets/med1.png";
-import Med2 from "../assets/med2.png";
-import Med3 from "../assets/med3.png";
-import Med4 from "../assets/med4.png";
-import Med5 from "../assets/med5.png";
+import Med1 from "../assets/dog/med1.png";
+import Med2 from "../assets/dog/med2.png";
+import Med3 from "../assets/dog/med3.png";
+import Med4 from "../assets/dog/med4.png";
+import Med5 from "../assets/dog/med5.png";
 import Footer from "../components/Footer";
 
 import "../css/dogMed.css";

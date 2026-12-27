@@ -4,6 +4,7 @@ import mainimage from "../assets/homePage.jpeg";
 import Category from "../components/Category.jsx";
 
 import { FaPaw, FaCat, FaDog } from "react-icons/fa";
+import { GiCow } from "react-icons/gi";
 
 import "../css/Home.css";
 
@@ -61,7 +62,7 @@ function HomePage() {
 
                 <Category
                     image={cow}
-                    icon={<FaDog size={35} />}
+                    icon={<GiCow  size={55} />}
                     animal="Cows"
                     bgc="#0B2D52"
                     iconColor="#F4B942"

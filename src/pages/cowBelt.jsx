@@ -1,12 +1,12 @@
 
 import { useState } from "react";
-import { FaPaw, FaShieldAlt, FaMoon, FaHeart } from "react-icons/fa";
+import {FaShieldAlt, FaMoon, FaHeart } from "react-icons/fa";
 import { GiCow } from "react-icons/gi";
 
-import belt1 from "../assets/cowBelt.png";
-import belt2 from "../assets/belt2.png";
-import belt3 from "../assets/belt3.png";
-import belt4 from "../assets/belt4.png";
+import belt1 from "../assets/cow/cowBelt.png";
+import belt2 from "../assets/cow/cowbelt2.png";
+import belt3 from "../assets/cow/cowbelt3.png";
+import belt4 from "../assets/cow/cowbelt4.png";
 import Footer from "../components/Footer";
 
 import "../css/cowBelt.css";
@@ -183,7 +183,7 @@ function CowBelt() {
                 </p>
 
                 <div id="belt-impact-card">
-                    <GiCow />
+                        <GiCow color="black"  size={50} />
                     <h3>One Belt, One Safer Life</h3>
                     <p>
                         Help us provide reflective neck belts to

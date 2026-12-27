@@ -1,25 +1,25 @@
-import mainImage from "../assets/cowDonationMain.png";
+import mainImage from "../assets/cow/cowDonationMain.png";
 import { useNavigate } from "react-router-dom";
 import "../css/cowDonation.css";
-import belt from "../assets/cowBelt.png";
-import food from "../assets/cowFood.png";
-import feeder from "../assets/cowFeeder.png";
-import medi from "../assets/cowMed.png";
-import transport from "../assets/cowEmg.png";
+import belt from "../assets/cow/cowBelt.png";
+import food from "../assets/cow/cowFood.png";
+import feeder from "../assets/cow/cowFeeder.png";
+import medi from "../assets/cow/cowMed.png";
+import transport from "../assets/cow/cowEmg.png";
 import Footer from "../components/Footer.jsx";
-
 import {
-    FaDog,
-    FaPaw,
-    FaBone,
-    FaHeart,
-    FaHouse,
-    FaGift,
-    FaBriefcaseMedical,
-    FaHandHoldingHeart
+  FaGift,
+  FaBriefcaseMedical,
+  FaHeart,
+  FaLeaf,
+  FaHandHoldingHeart
 } from "react-icons/fa6";
 
-import { GiDogBowl, GiSittingDog } from "react-icons/gi";
+import {
+  GiCow,
+  GiMilkCarton,
+} from "react-icons/gi";
+
 function cowDonation(){
     const navigation =useNavigate();
     const cowItems=[
@@ -58,7 +58,7 @@ function cowDonation(){
             quantity:"/service",
             image:transport,
             path:"/cowService",
-            
+
         },
          {
             id:5,
@@ -69,32 +69,30 @@ function cowDonation(){
             image:medi,
             path:"/cowMed",
         },
-        
+
     ]
     return(
         <div id="cow-page">
         <div id="main-image-div">
             <img id="main-image" src={mainImage}/>
-            <h1>join Us <br  /> to protect the cows</h1>
-            <h2>your small contribution makes a big differnce</h2>
-            <FaPaw id="icon1"/>
-            <FaPaw id="icon2"/>
-            <FaPaw id="icon3"/>
+            <h1>Your Kindness <br/>Can Make a Difference</h1>
+            <h2>Your small contribution makes a big difference</h2>
+
+            <GiCow id="cowMain"/>
             <FaHeart id="icon4"/>
+
         </div>
 
         <div id="cards-div">
-            <FaHeart id="heart-icon"/>
-           
-            <FaPaw id="paw-icon1"/>
-            <FaPaw id="paw-icon2"/>
-            <FaBriefcaseMedical id="medi-icon1"/>
+            <GiCow id="cow-icon"/>
+            <FaLeaf id="leaf-icon2"/>
+            <GiMilkCarton id="milk-icon1"/>
              <FaBriefcaseMedical id="medi-icon2"/>
             <FaGift id="gift-icon1"/>
-            <FaGift id="gift-icon2"/>
+            <GiMilkCarton id="milk-icon2"/>
             <FaHandHoldingHeart id="hold-icon" />
             {cowItems.map((item)=>(
-               
+
                 <div id="cow-card" key={item.id}>
                     <img src={item.image}/>
                      <div id="texts">
@@ -102,12 +100,12 @@ function cowDonation(){
                         <p id="subtitles">{item.des}</p>
                         <p id="cost">{item.price}{item.quantity}</p>
                         <button onClick={()=>navigation(item.path)}>Donate</button>
-                        
+
                     </div>
-                        
+
                     </div>
-            
-                
+
+
             ))}
 
         </div>

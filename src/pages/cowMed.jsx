@@ -1,12 +1,11 @@
-
 import { useState } from "react";
 import { FaPaw, FaHeart, FaBriefcaseMedical, FaStethoscope } from "react-icons/fa";
 import { GiCow } from "react-icons/gi";
 
-import food1 from "../assets/cowFood.png";
-import food2 from "../assets/food2.png";
-import food3 from "../assets/food3.png";
-import food4 from "../assets/food4.png";
+import med1 from "../assets/cow/cowMed.png";
+import med2 from "../assets/cow/cowMed2.png";
+import med3 from "../assets/cow/cowMed3.png";
+import med4 from "../assets/cow/cowMed4.png";
 import Footer from "../components/Footer";
 
 import "../css/cowMed.css";
@@ -15,10 +14,10 @@ function CowMed() {
     const price = 180;
 
     const [quantity, setQuantity] = useState(1);
-    const [selectedImage, setSelectedImage] = useState(food1);
+    const [selectedImage, setSelectedImage] = useState(med1);
 
     // Add your other cow medicine images here when available
-    const foodImages = [food1, food2, food3, food4];
+    const foodImages = [med1, med2, med3, med4];
 
     const totalAmount = price * quantity;
 
@@ -185,7 +184,7 @@ function CowMed() {
                 </p>
 
                 <div id="Med-impact-card">
-                    <GiCow />
+                    <GiCow color="black"  size={50} />
                     <h3>One Medical Kit, Better Cow Health</h3>
                     <p>
                         Help us provide essential veterinary

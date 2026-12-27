@@ -1,12 +1,12 @@
 import { useState } from "react";
 import { FaHeart, FaMoon, FaPaw, FaShieldAlt } from "react-icons/fa";
 
-import food1 from "../assets/food1.png";
-import food2 from "../assets/food5.png";
-import food3 from "../assets/food6.png";
-import food4 from "../assets/food7.png";
-import food5 from "../assets/food8.png";
-import food6 from "../assets/food9.png";
+import food1 from "../assets/dog/food1.png";
+import food2 from "../assets/dog/food5.png";
+import food3 from "../assets/dog/food6.png";
+import food4 from "../assets/dog/food7.png";
+import food5 from "../assets/dog/food8.png";
+import food6 from "../assets/dog/food9.png";
 import Footer from "../components/Footer";
 
 import "../css/dogFood.css";

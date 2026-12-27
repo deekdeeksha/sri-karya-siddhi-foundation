@@ -3,10 +3,10 @@ import { useState } from "react";
 import { FaPaw, FaTint, FaLeaf, FaHeart } from "react-icons/fa";
 import { GiCow } from "react-icons/gi";
 
-import belt1 from "../assets/cowBelt.png";
-import belt2 from "../assets/belt2.png";
-import belt3 from "../assets/belt3.png";
-import belt4 from "../assets/belt4.png";
+import fed1 from "../assets/cow/cowFeeder.png";
+import fed2 from "../assets/cow/cowFeeder2.png";
+import fed3 from "../assets/cow/cowFeeder3.png";
+import fed4 from "../assets/cow/cowFeeder4.png";
 
 import Footer from "../components/Footer";
 
@@ -16,10 +16,10 @@ function CowFeeder() {
     const price = 200;
 
     const [quantity, setQuantity] = useState(1);
-    const [selectedImage, setSelectedImage] = useState(belt1);
+    const [selectedImage, setSelectedImage] = useState(fed1);
 
     // Add your other cow feeder images here when available
-    const beltImages = [belt1, belt2, belt3, belt4];
+    const beltImages = [fed1, fed2, fed3, fed4];
 
     const totalAmount = price * quantity;
 
@@ -186,7 +186,7 @@ function CowFeeder() {
                 </p>
 
                 <div id="feeder-impact-card">
-                    <GiCow />
+                  <GiCow color="black"  size={50} />
                     <h3>One Feeder, Many Happy Cows</h3>
                     <p>
                         Help us provide clean feeding spaces

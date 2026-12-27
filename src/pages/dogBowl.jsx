@@ -3,9 +3,9 @@ import { useState } from "react";
 import { FaPaw, FaShieldAlt, FaMoon, FaHeart } from "react-icons/fa";
 import { GiDogBowl } from "react-icons/gi";
 
-import bowl1 from "../assets/bowl1.png";
-import bowl2 from "../assets/bowl2.png";
-import bowl3 from "../assets/bowl3.png";
+import bowl1 from "../assets/dog/bowl1.png";
+import bowl2 from "../assets/dog/bowl2.png";
+import bowl3 from "../assets/dog/bowl3.png";
 
 import Footer from "../components/Footer";
 
