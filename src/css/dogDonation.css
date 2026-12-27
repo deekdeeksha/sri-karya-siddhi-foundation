@@ -227,3 +227,209 @@
     background-color: greenyellow;
     color: white;
 }
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    #main-image-div {
+        height: 55vh;
+        min-height: 300px;
+        overflow: hidden;
+    }
+
+    #main-image {
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    #main-image-div h1 {
+        right: 5%;
+        left: 5%;
+        top: 35px;
+        font-size: clamp(23px, 5vw, 35px);
+    }
+
+    #main-image-div h2 {
+        right: 5%;
+        left: 5%;
+        top: 115px;
+        font-size: clamp(17px, 3.5vw, 24px);
+    }
+
+    #main-image-div #icon1 {
+        font-size: 38px;
+        right: 8%;
+        top: 15px;
+    }
+
+    #main-image-div #icon2 {
+        font-size: 38px;
+        right: 15%;
+        top: 180px;
+    }
+
+    #main-image-div #icon3 {
+        font-size: 38px;
+        right: 7%;
+        top: 240px;
+    }
+
+    #main-image-div #icon4 {
+        font-size: 40px;
+        right: auto;
+        left: 10%;
+        bottom: 30px;
+    }
+
+    #cards-div {
+        padding: 20px 10px;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    #cards-div #dog-card {
+        width: 90%;
+        min-height: 160px;
+    }
+
+    #dog-card img {
+        width: 38%;
+        height: 140px;
+        object-fit: cover;
+    }
+
+    #dog-card #texts {
+        width: 62%;
+        padding: 8px;
+        gap: 8px;
+    }
+
+    #texts #headings {
+        font-size: 18px;
+    }
+
+    #texts #subtitles {
+        font-size: 14px;
+    }
+
+    #texts #cost {
+        font-size: 16px;
+    }
+
+    #texts button {
+        font-size: 14px;
+    }
+
+    #cards-div #paw-icon1,
+    #cards-div #paw-icon2,
+    #cards-div #gift-icon1,
+    #cards-div #gift-icon2,
+    #cards-div #medi-icon1,
+    #cards-div #medi-icon2,
+    #cards-div #hold-icon {
+        font-size: 25px;
+        opacity: 0.6;
+    }
+
+}
+
+
+/* =================================
+   SMALL MOBILE DEVICES
+================================= */
+
+@media screen and (max-width: 480px) {
+
+    #main-image-div {
+        height: 42vh;
+        min-height: 250px;
+    }
+
+    #main-image-div h1 {
+        top: 30px;
+        font-size: 23px;
+    }
+
+    #main-image-div h2 {
+        top: 95px;
+        font-size: 16px;
+    }
+
+    #main-image-div #icon1,
+    #main-image-div #icon2,
+    #main-image-div #icon3 {
+        font-size: 28px;
+    }
+
+    #main-image-div #icon2 {
+        top: 145px;
+    }
+
+    #main-image-div #icon3 {
+        top: 190px;
+    }
+
+    #main-image-div #icon4 {
+        font-size: 30px;
+        bottom: 15px;
+    }
+
+    #cards-div {
+        padding: 15px 8px;
+        gap: 15px;
+    }
+
+    #cards-div #dog-card {
+        width: 100%;
+        min-height: 140px;
+        padding: 8px;
+    }
+
+    #dog-card img {
+        width: 36%;
+        height: 125px;
+        object-fit: cover;
+    }
+
+    #dog-card #texts {
+        width: 64%;
+        min-height: 125px;
+        gap: 6px;
+        padding: 3px;
+    }
+
+    #texts #headings {
+        font-size: 16px;
+    }
+
+    #texts #subtitles {
+        font-size: 12px;
+    }
+
+    #texts #cost {
+        font-size: 15px;
+    }
+
+    #texts button {
+        padding: 5px 9px;
+        font-size: 13px;
+    }
+
+    #cards-div #paw-icon1,
+    #cards-div #paw-icon2,
+    #cards-div #gift-icon1,
+    #cards-div #gift-icon2,
+    #cards-div #medi-icon1,
+    #cards-div #medi-icon2,
+    #cards-div #hold-icon {
+        font-size: 20px;
+    }
+
+}
+
+
+

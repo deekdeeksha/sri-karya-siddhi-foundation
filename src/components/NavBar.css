@@ -74,16 +74,12 @@
     align-items: center;
     justify-content: center;
     gap: 12px;
-
     width: 135px;
     padding: 14px 20px;
-
     background-color: #F4B942;
     color: #071D32;
-
     border: none;
     border-radius: 30px;
-
     font-size: 17px;
     font-weight: bold;
     cursor: pointer;

@@ -1,9 +1,9 @@
-
 import { FaHome, FaInfoCircle, FaUser } from "react-icons/fa";
 import "./NavBar.css";
 import logo from "../assets/logo.jpeg";
-
+import { useNavigate } from "react-router-dom";
 function NavBar() {
+    const navigate = useNavigate();
     return (
         <nav id="nav">
 
@@ -29,9 +29,9 @@ function NavBar() {
 
             </div>
 
-            <button id="login">
+            <button id="login" onClick={() =>navigate("/adminLogin")}>
                 <FaUser />
-                Login
+                Admin Login
             </button>
 
         </nav>

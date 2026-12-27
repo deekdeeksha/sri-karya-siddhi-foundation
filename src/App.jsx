@@ -13,6 +13,7 @@ import CFood from "./pages/cowFood";
 import Feeder from "./pages/cowFeeder";
 import Service from "./pages/cowService";
 import CMed from "./pages/cowMed";
+import AdminLogin from "./pages/adminLogin";        
 function App() {
     return (
         <BrowserRouter>
@@ -30,7 +31,7 @@ function App() {
                 <Route path="/cowFeeder" element={<Feeder/>} />
                 <Route path="/cowService" element={<Service/>} />
                 <Route path="/cowMed" element={<CMed/>} />   
-                 
+                <Route path="/adminLogin" element={<AdminLogin/>} />
             </Routes>
         </BrowserRouter>
     );

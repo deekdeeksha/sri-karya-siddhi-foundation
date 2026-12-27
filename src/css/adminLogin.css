@@ -1,0 +1,481 @@
+#mainBg{
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    position: relative;
+}
+#bgImage{
+    height: 100vh;
+    width: 100vw;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+}
+#logomain{
+    height:150px;
+    width: 150px;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    border-radius: 50%;
+}
+#loginNav{
+    height: 200px;
+    width: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
+#foundationName{
+    position: absolute;
+    top:0;
+    text-align: center;
+    left: 200px;
+    font-size: 40px;
+    padding-left: 15px;
+    text-transform: capitalize;
+    border-Left: 3px solid #0B2D52;
+    color: #0B2D52;
+}
+#loginForm{
+    height: 85vh;
+    width: 45%;
+    position: absolute;
+    top:10%;
+    background-color: #fff;
+    right: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding:10px 10px 10px 10px;
+    border-radius: 13px;
+}
+#missionStatement{
+    position: absolute;
+    top: 18%;
+    left:14%;
+    font-size: 20px;
+    color: #0B2D52;
+}
+#loginSubtitle{
+    font-size: 16px;
+    color:gray;
+    text-align: center;
+    font-weight:200;
+    margin-top:0;
+    text-transform: capitalize;
+}
+#loginTitle{
+    
+    font-size: 38px;
+    color: #0B2D52;
+    text-align: center;
+    font-weight:800;
+    margin-bottom:0;
+    text-transform: capitalize;
+}
+#shieldIcon{
+   
+    font-size: 100px;
+    color: #0B2D52;
+  
+}
+#lockIcon{
+    font-size: 20px;
+}
+#usernameDiv{
+    height: 50px;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    border-radius: 5px;
+    border: 1px solid #0B2D52;
+    margin-bottom: 20px;
+    padding: 3px;
+}
+#passwordDiv{
+    height: 50px;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    border-radius: 5px;
+    border: 1px solid #0B2D52;
+    margin-bottom: 20px;
+    padding: 3px;
+}
+
+#username{
+    height:40px;
+    width: 80%;
+    text-align:flex-start;
+    border-radius: 5px;
+    font-size: 16px; 
+    color: #0B2D52;
+    outline: none;
+    border: none;
+    
+}
+#password{
+    height: 40px;
+    width: 80%;
+    text-align:flex-start;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 16px; 
+    color: #0B2D52;
+   
+}
+#loginBtn{
+    height: 50px;
+    width: 30%;
+    background-color: #0B2D52;
+    color: #fff;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom:50px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.5s ease;
+}
+#loginBtn:hover{
+    background-color:white;
+    color: #0B2D52;
+    border: 1px solid #0B2D52;
+    transform: scale(1.09);
+}
+#pawIcon{
+    font-size: 22px;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    rotate: calc(-45deg);
+    color: #0d0d0ef3;
+    margin-bottom: 20px;
+}
+#lockIconSmall{
+    font-size: 22px;
+    position: absolute;
+    top: 30%;
+    right: 10%;
+    rotate: calc(25deg);
+    color: #ecfd05f8;
+    margin-bottom: 20px;
+}
+#helpIcon{
+    font-size: 25px;
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+    rotate: calc(-25deg);
+    color: #68e402fa;
+    margin-bottom: 20px;
+}
+#userIcon{
+    font-size: 22px;
+    position: absolute;
+    bottom:3%;
+    left: 20%;
+    rotate: calc(-12deg);
+    color: #029ce4fa;
+    margin-bottom: 20px;
+}
+#shieldIconSmall{
+    font-size: 22px;
+    position: absolute;
+    bottom: 40%;
+    left: 5%;
+    rotate: calc(-25deg);
+    color: #520b52f6;
+    margin-bottom: 20px;
+}
+#cashIcon{
+    font-size: 22px;
+    position: absolute;
+    bottom: 40%;
+    right: 5%;
+    rotate: calc(25deg);
+    color: #f4b942fb;
+    margin-bottom: 20px;
+}
+#paypalIcon{
+    font-size: 22px;
+    position: absolute;
+    top: 10%;
+    right:25%;
+    rotate: calc(-25deg);
+    color: #0b52a5a4;
+    margin-bottom: 20px;
+}
+#heartIcon1{
+    font-size: 22px;
+    position: absolute;
+    top: 35%;
+    left: 15%;
+    rotate: calc(-25deg);
+    color: #f40202f3;
+    margin-bottom: 20px;
+}
+#heartIcon2{
+    font-size: 22px;
+    position: absolute;
+    bottom: 1%;
+    right: 35%;
+    rotate: calc(-25deg);
+    color: #f40202f1;
+    margin-bottom: 20px;
+}
+.bgIcons{
+    position: absolute;
+    z-index: 1;
+    opacity: 0.5;
+    transition: all 0.5s ease;
+}
+.bgIcons:hover{
+    opacity: 1;
+    transform: scale(1.2); 
+}
+
+/* ================================
+   TABLET RESPONSIVENESS
+================================ */
+
+@media screen and (max-width: 1024px) {
+
+    #loginNav {
+        width: 50%;
+        height: 160px;
+    }
+
+    #logomain {
+        height: 110px;
+        width: 110px;
+        left: 15px;
+    }
+
+    #foundationName {
+        font-size: 28px;
+        left: 140px;
+    }
+
+    #loginForm {
+        width: 48%;
+        right: 2%;
+        height: 80vh;
+    }
+
+    #loginTitle {
+        font-size: 32px;
+    }
+
+    #usernameDiv,
+    #passwordDiv {
+        width: 75%;
+    }
+
+    #loginBtn {
+        width: 45%;
+    }
+
+    #missionStatement {
+        font-size: 17px;
+        left: 8%;
+    }
+}
+
+
+/* ================================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media screen and (max-width: 768px) {
+
+    #mainBg {
+        min-height: 100vh;
+        height: auto;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px 0;
+        overflow-y: auto;
+    }
+
+    #bgImage {
+        height: 100%;
+        min-height: 100vh;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+        position: fixed;
+        top: 0;
+        left: 0;
+    }
+
+    #loginNav {
+        position: relative;
+        width: 100%;
+        height: 130px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 15px;
+    }
+
+    #logomain {
+        height: 85px;
+        width: 85px;
+        position: absolute;
+        top: 5px;
+        left: 15px;
+    }
+
+    #foundationName {
+        position: relative;
+        top: auto;
+        left: auto;
+        font-size: clamp(20px, 5vw, 27px);
+        padding-left: 12px;
+        margin-left: 95px;
+    }
+
+    #missionStatement {
+        display: none;
+    }
+
+    #loginForm {
+        position: relative;
+        top: auto;
+        right: auto;
+        width: 90%;
+        max-width: 450px;
+        min-height: 580px;
+        height: auto;
+        padding: 30px 15px;
+        margin: 0 auto;
+    }
+
+    #loginTitle {
+        font-size: 30px;
+    }
+
+    #loginSubtitle {
+        font-size: 14px;
+    }
+
+    #shieldIcon {
+        font-size: 75px;
+    }
+
+    #usernameDiv,
+    #passwordDiv {
+        width: 90%;
+    }
+
+    #username,
+    #password {
+        width: 80%;
+        font-size: 14px;
+    }
+
+    #loginBtn {
+        width: 60%;
+        height: 48px;
+        font-size: 16px;
+    }
+
+    .bgIcons {
+        font-size: 16px;
+        opacity: 0.3;
+    }
+
+    #pawIcon,
+    #heartIcon1,
+    #shieldIconSmall {
+        left: 3%;
+    }
+
+    #cashIcon,
+    #lockIconSmall,
+    #helpIcon {
+        right: 3%;
+    }
+}
+
+
+/* ================================
+   SMALL MOBILE DEVICES
+================================ */
+
+@media screen and (max-width: 480px) {
+
+    #loginNav {
+        height: 110px;
+    }
+
+    #logomain {
+        height: 65px;
+        width: 65px;
+        left: 10px;
+    }
+
+    #foundationName {
+        font-size: 18px;
+        margin-left: 65px;
+        padding-left: 8px;
+        border-left: 2px solid #0B2D52;
+    }
+
+    #loginForm {
+        width: 94%;
+        min-height: 550px;
+        padding: 25px 10px;
+    }
+
+    #loginTitle {
+        font-size: 26px;
+    }
+
+    #loginSubtitle {
+        font-size: 12px;
+    }
+
+    #shieldIcon {
+        font-size: 65px;
+    }
+
+    #usernameDiv,
+    #passwordDiv {
+        width: 95%;
+        height: 46px;
+    }
+
+    #username,
+    #password {
+        height: 38px;
+        font-size: 13px;
+    }
+
+    #loginBtn {
+        width: 75%;
+        font-size: 15px;
+    }
+
+    #lockIconSmall,
+    #paypalIcon,
+    #userIcon,
+    #heartIcon2 {
+        display: none;
+    }
+}
